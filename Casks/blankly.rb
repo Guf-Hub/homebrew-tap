@@ -1,6 +1,6 @@
 cask "blankly" do
-  version "1.5.3"
-  sha256 "19032642ef58038f91020e0889b1450e72233f20ff60a5b27ea9bc23dba9f13b"
+  version "1.5.4"
+  sha256 "fb99750c7bbf69fbe6edad671c7862a439a4bc652567df112e357d32d2c8fe39"
 
   url "https://github.com/Guf-Hub/blankly/releases/download/v#{version}/Blankly.dmg"
   name "Blankly"
